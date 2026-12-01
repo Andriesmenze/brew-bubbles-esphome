@@ -18,8 +18,8 @@ substitutions:
   # Temperatures were averaged over the last 5 one-minute readings.
   temperature_interval: 60s
   temperature_average_window: "5"
-  # Glitch filter for the photointerrupter. 13us is the ESPHome default and the
-  # largest value the ESP8266 accepts; the original firmware had no filter.
+  # Ignore pulses shorter than this. The original firmware had no filter; raise
+  # it (for example to 10ms) if one bubble is counted more than once.
   bubble_internal_filter: 13us
   # Hold the reset button for this long to factory-reset the device.
   reset_hold_time: 5s
@@ -29,8 +29,8 @@ esphome:
   friendly_name: ${friendly_name}
   comment: Brew Bubbles airlock bubble counter
   project:
-    name: lbussy.brew-bubbles
-    version: "3.0.0"
+    name: andriesmenze.brew-bubbles-esphome
+    version: "1.0.0"
 
 esp8266:
   board: d1_mini
