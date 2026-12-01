@@ -24,6 +24,10 @@ Well, if you want to go crazy, you can connect Brew Bubbles to [Brewer's Friend]
 
 Have I piqued your interest? Want to know how to get started? I'm glad you asked. The average garage handyman can build brew Bubbles for around $10, and it takes all of an hour before you are up and running.
 
+## ESPHome firmware
+
+This fork adds an [ESPHome](https://esphome.io) configuration for the Brew Bubbles shield in [`esphome/`](esphome/). It counts bubbles the same way as the original firmware (rising edges over a 60 s loop, reported as the average of the last 15 readings), reads the optional room and vessel DS18B20 probes, and reports to Home Assistant through the built-in ESPHome integration. See [docs/esphome/index.md](docs/esphome/index.md) for setup, the entity list, and how it compares with the 2.2.3 firmware.
+
 Start with the [full documentation](https://brew-bubbles.readthedocs.io/en/latest/), or explore the repository here.
 
 Brew Bubbles is a mature, stable product with no intended roadmap changes. It is maintained for historical reference only. No new releases, upgrades, or individual support are promised. Ask questions in [GitHub Discussions](https://github.com/lbussy/brew-bubbles/discussions) and report reproducible defects in [GitHub Issues](https://github.com/lbussy/brew-bubbles/issues). The original [HomeBrewTalk thread](https://homebrewtalk.com/threads/brew-bubbles-web-enabled-airlock.673559/) remains available as a historical community resource.
