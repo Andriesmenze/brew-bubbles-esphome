@@ -28,6 +28,8 @@ Have I piqued your interest? Want to know how to get started? I'm glad you asked
 
 This fork adds an [ESPHome](https://esphome.io) configuration for the Brew Bubbles shield in [`esphome/`](esphome/). It counts bubbles the same way as the original firmware (rising edges over a 60 s loop, reported as the average of the last 15 readings), reads the optional room and vessel DS18B20 probes, and reports to Home Assistant through the built-in ESPHome integration. See [docs/esphome/index.md](docs/esphome/index.md) for setup, the entity list, and how it compares with the 2.2.3 firmware.
 
+The 2.2.3 PlatformIO source is no longer part of this fork's working tree. The released binaries and a source archive are kept in [`preserved/2.2.3/`](preserved/2.2.3/), and the full source remains in the git history and the [upstream repository](https://github.com/lbussy/brew-bubbles).
+
 Start with the [full documentation](https://brew-bubbles.readthedocs.io/en/latest/), or explore the repository here.
 
 Brew Bubbles is a mature, stable product with no intended roadmap changes. It is maintained for historical reference only. No new releases, upgrades, or individual support are promised. Ask questions in [GitHub Discussions](https://github.com/lbussy/brew-bubbles/discussions) and report reproducible defects in [GitHub Issues](https://github.com/lbussy/brew-bubbles/issues). The original [HomeBrewTalk thread](https://homebrewtalk.com/threads/brew-bubbles-web-enabled-airlock.673559/) remains available as a historical community resource.
