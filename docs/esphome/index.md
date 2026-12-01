@@ -31,7 +31,7 @@ Each probe has its own one-wire bus, so no sensor addresses need to be configure
 
 ## How Bubbles Are Counted
 
-The logic follows the original firmware (`src/bubbles.cpp`):
+The logic follows the original firmware (`src/bubbles.cpp` in the 2.2.3 source, see {ref}`esphome-223-firmware`):
 
 - Rising edges on D1 are counted over a 60 second loop and scaled to bubbles per minute using the time that actually passed.
 - **Bubbles per Minute** is the sliding average of the last 15 one-minute readings, the value the original reported as `bpm`. Until 15 readings exist, it averages the readings so far.
@@ -109,5 +109,17 @@ For a board that was set up through the Brew Bubbles custom integration:
 3. Delete the old Brew Bubbles integration entry for that board.
 4. Rename the new ESPHome entities to the old entity IDs. Their units match the old ones (`bubbles/min` and °C), so the recorded history continues.
 
+(esphome-223-firmware)=
+
+## The 2.2.3 Firmware
+
+ESPHome is the only firmware built from this repository. The PlatformIO source of the 2.2.3 firmware is no longer in the working tree. It is kept in three places:
+
+- [`preserved/2.2.3/`] holds the released `firmware.bin` and `littlefs.bin`, the source archive `source-2.2.3.tar.gz` and the flash procedure. Use these to put a board back on 2.2.3.
+- The git history up to the ESPHome conversion still contains the full `src/`, `data/` and `platformio.ini`.
+- The [upstream repository] remains the reference for the original project.
+
 [esphome]: https://esphome.io
 [`esphome/`]: https://github.com/Andriesmenze/brew-bubbles-esphome/tree/main/esphome
+[`preserved/2.2.3/`]: https://github.com/Andriesmenze/brew-bubbles-esphome/tree/main/preserved/2.2.3
+[upstream repository]: https://github.com/lbussy/brew-bubbles
