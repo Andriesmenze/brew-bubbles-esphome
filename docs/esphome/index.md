@@ -2,7 +2,7 @@
 
 # ESPHome Firmware
 
-This fork replaces the 2.2.3 Arduino firmware with an [ESPHome] configuration for the same hardware: a Wemos D1 Mini on the Brew Bubbles shield. Home Assistant picks the boards up through its built-in ESPHome integration, so the separate Brew Bubbles custom integration is no longer needed for them.
+Alongside the 2.2.3 Arduino firmware, this fork provides an [ESPHome] configuration for the same hardware: a Wemos D1 Mini on the Brew Bubbles shield. Home Assistant picks the boards up through its built-in ESPHome integration, so the separate Brew Bubbles custom integration is no longer needed for them.
 
 The configuration lives in the [`esphome/`] directory:
 
@@ -10,7 +10,7 @@ The configuration lives in the [`esphome/`] directory:
 | ---------------------------- | ---------------------------------------------------------- |
 | `common/brewbubbles.yaml`    | Shared package: pins, bubble counting, probes, entities    |
 | `brewbubbles1.yaml` … `5`    | One file per board: hostname, display name and API key     |
-| `secrets.example.yaml`       | Template for `secrets.yaml` (Wi-Fi and per-board API keys) |
+| `secrets.example.yaml`       | Template for `secrets.yaml` (Wi-Fi, web login, API keys)   |
 | `requirements.txt`           | The ESPHome version the configs are tested with            |
 
 ```{contents}
@@ -64,7 +64,7 @@ The window sizes and intervals are substitutions at the top of `common/brewbubbl
 | `temp_unit` and the °F / °C setting                  | The device reports °C; Home Assistant converts to your unit system or a per-entity unit     |
 | `calibrate.room`, `calibrate.vessel`                 | Temperature Offset numbers (in °C)                                                          |
 | `datetime` of the last reading                       | The entity's "last updated" time in Home Assistant                                          |
-| Web page on port 80                                  | ESPHome web server on port 80                                                               |
+| Web page on port 80                                  | ESPHome web server on port 80, behind the login from `secrets.yaml`                         |
 | Wi-Fi set up through the "brewbubbles" access point  | Wi-Fi from `secrets.yaml`; a fallback hotspot named after the board opens if it can't connect |
 | Brewer's Friend, Brewfather, ThingSpeak, URL targets | Not in the firmware; send the data from Home Assistant (for example with a `rest_command`)  |
 | Firmware update check in the custom integration      | ESPHome update entities, shown when the ESPHome Device Builder add-on manages the boards    |

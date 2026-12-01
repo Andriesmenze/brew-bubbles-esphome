@@ -57,9 +57,14 @@ wifi:
 
 captive_portal:
 
-# Local status page on port 80, replacing the original web UI.
+# Local status page on port 80, replacing the original web UI. It can press
+# the Restart and Factory Reset buttons, so it requires a login.
 web_server:
   port: 80
+  auth:
+    type: digest
+    username: !secret web_username
+    password: !secret web_password
   # No unauthenticated firmware upload on the normal network; the captive
   # portal on the fallback hotspot still accepts one for recovery.
   ota: false
