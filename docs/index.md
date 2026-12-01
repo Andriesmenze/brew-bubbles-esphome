@@ -8,6 +8,8 @@
 
 Brew Bubbles is a mature, stable product with no intended roadmap changes. It is maintained for historical reference only. No new releases, upgrades, or individual support are promised. Firmware 2.2.3 is the final supported version.
 
+This fork also provides an {doc}`ESPHome configuration <esphome/index>` for the same hardware, which reports to Home Assistant through its built-in ESPHome integration.
+
 One of the very first things a homebrewer does in the morning after a brew day is rush to the fermenter and look to see if the airlock is bubbling. Just in case you are not quite at the point you take a day off afterward, or even remember to brew on Saturday, this project is for you.
 
 Brew Bubbles is a combination hardware/software solution for homebrewers. Brew Bubbles intends to monitor the fermentation process by counting and reporting bubbles in an S-type airlock as “Bubbles per Minute” (BPM.) Also, since not everyone has a fancy fermentation chamber and temperature control, Brew Bubbles optionally reports your fermenter’s temperature as well as that of which the room in which the fermenter rests. All of these reports in a compact mobile-responsive web page served by Brew Bubbles.
@@ -31,6 +33,7 @@ Use [GitHub Discussions] for questions and community help. Report reproducible d
 
 prerequisites/index
 assembly/index
+esphome/index
 installation/index
 setup/index
 configuration/index
