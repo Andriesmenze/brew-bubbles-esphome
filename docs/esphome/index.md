@@ -120,6 +120,6 @@ ESPHome is the only firmware built from this repository. The PlatformIO source o
 - The [upstream repository] remains the reference for the original project.
 
 [esphome]: https://esphome.io
-[`esphome/`]: https://github.com/vanderMerkProjects/brew-bubbles-esphome-fork/tree/main/esphome
+[`esphome/`]: https://github.com/vanderMerkProjects/brew-bubbles-esphome/tree/main/esphome
 [`preserved/2.2.3/`]: https://github.com/vanderMerkProjects/brew-bubbles-esphome-fork/tree/main/preserved/2.2.3
 [upstream repository]: https://github.com/lbussy/brew-bubbles
