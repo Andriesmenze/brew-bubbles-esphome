@@ -29,7 +29,7 @@ esphome:
   friendly_name: ${friendly_name}
   comment: Brew Bubbles airlock bubble counter
   project:
-    name: andriesmenze.brew-bubbles-esphome
+    name: vandermerkprojects.brew-bubbles-esphome
     version: "1.0.0"
 
 esp8266:
