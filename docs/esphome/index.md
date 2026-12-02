@@ -25,7 +25,7 @@ The configuration lives in the [`esphome/`] directory:
 | Ambient DS18B20 ("ROOM" header)    | D2          | GPIO4  | `one_wire` + `dallas_temp` |
 | Vessel DS18B20 ("VESSEL" header)   | D3          | GPIO0  | `one_wire` + `dallas_temp` |
 | Reset button (active low)          | D5          | GPIO14 | `binary_sensor`, pull-up   |
-| On-board LED (active low)          | D4          | GPIO2  | `status_led`               |
+| On-board LED (active low)          | D4          | GPIO2  | `status_led` light         |
 
 Each probe has its own one-wire bus, so no sensor addresses need to be configured.
 
@@ -69,7 +69,7 @@ The window sizes and intervals are substitutions at the top of `common/brewbubbl
 | Brewer's Friend, Brewfather, ThingSpeak, URL targets | Not in the firmware; send the data from Home Assistant (for example with a `rest_command`)  |
 | Firmware update check in the custom integration      | ESPHome update entities, shown when the ESPHome Device Builder add-on manages the boards    |
 | Last readings restored after a quick reboot          | Averages start again after a reboot                                                         |
-| LED flashes on each bubble                           | LED blinks only for errors and warnings (`status_led`)                                      |
+| LED flashes on each bubble                           | LED flashes on each bubble; while there is a warning or error it blinks that pattern instead |
 
 Two behaviours differ in ways you may notice:
 

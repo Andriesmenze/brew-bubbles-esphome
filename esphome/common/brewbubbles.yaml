@@ -69,10 +69,18 @@ web_server:
   # portal on the fallback hotspot still accepts one for recovery.
   ota: false
 
-status_led:
-  pin:
-    number: GPIO2
-    inverted: true
+# On-board LED: a short flash on every bubble, like the original firmware.
+# While the device has a warning or error it blinks the status pattern
+# instead (slow blink: warning, fast blink: error).
+light:
+  - platform: status_led
+    id: bubble_led
+    name: Bubble LED
+    internal: true
+    restore_mode: ALWAYS_OFF
+    pin:
+      number: GPIO2
+      inverted: true
 
 one_wire:
   - platform: gpio
@@ -89,6 +97,7 @@ sensor:
     name: Bubbles per Minute (last minute)
     pin:
       number: GPIO5
+      allow_other_uses: true
       mode:
         input: true
         pullup: true
@@ -199,6 +208,23 @@ number:
     restore_value: true
 
 binary_sensor:
+  # Flashes the LED on each bubble. It polls the pin, so it may miss a very
+  # short pulse; the bubble count comes from the pulse counter, not from this.
+  - platform: gpio
+    id: bubble_flash
+    internal: true
+    pin:
+      number: GPIO5
+      allow_other_uses: true
+      mode:
+        input: true
+        pullup: true
+    use_interrupt: false
+    on_press:
+      - light.turn_on: bubble_led
+      - delay: 100ms
+      - light.turn_off: bubble_led
+
   # Reset button on the shield. The original firmware cleared its Wi-Fi
   # settings when this was held low at boot; here a long press factory-resets
   # the device (see docs/esphome).
