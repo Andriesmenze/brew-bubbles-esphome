@@ -2,6 +2,8 @@
 ---
 *It beats watching the grass grow!*
 
+> **About this fork:** this is a fork of [lbussy/brew-bubbles](https://github.com/lbussy/brew-bubbles) by Lee C. Bussy. It replaces the 2.2.3 Arduino firmware with an [ESPHome](https://esphome.io) configuration for the same Brew Bubbles shield, so the counter reports straight to Home Assistant. The hardware, bracket and assembly documentation are unchanged from the original project. See [ESPHome firmware](#esphome-firmware) below.
+
 I just did a Google search:
 
 ![alt text](https://raw.githubusercontent.com/lbussy/brew-bubbles/master/graphics/Google.png "Brew Bubbles")
@@ -30,8 +32,12 @@ This fork adds an [ESPHome](https://esphome.io) configuration for the Brew Bubbl
 
 The 2.2.3 PlatformIO source is no longer part of this fork's working tree. The released binaries and a source archive are kept in [`preserved/2.2.3/`](preserved/2.2.3/), and the full source remains in the git history and the [upstream repository](https://github.com/lbussy/brew-bubbles).
 
-Start with the [full documentation](https://brew-bubbles.readthedocs.io/en/latest/), or explore the repository here.
+Report problems with the ESPHome configuration in this fork's [issues](https://github.com/Andriesmenze/brew-bubbles-esphome/issues), not upstream.
 
-Brew Bubbles is a mature, stable product with no intended roadmap changes. It is maintained for historical reference only. No new releases, upgrades, or individual support are promised. Ask questions in [GitHub Discussions](https://github.com/lbussy/brew-bubbles/discussions) and report reproducible defects in [GitHub Issues](https://github.com/lbussy/brew-bubbles/issues). The original [HomeBrewTalk thread](https://homebrewtalk.com/threads/brew-bubbles-web-enabled-airlock.673559/) remains available as a historical community resource.
+## Original project
+
+The [full documentation](https://brew-bubbles.readthedocs.io/en/latest/) covers the hardware, assembly and the 2.2.3 firmware.
+
+The original Brew Bubbles is a mature, stable product with no intended roadmap changes. It is maintained for historical reference only. No new releases, upgrades, or individual support are promised. For the original hardware and firmware, ask questions in the upstream [GitHub Discussions](https://github.com/lbussy/brew-bubbles/discussions) and report reproducible defects in its [GitHub Issues](https://github.com/lbussy/brew-bubbles/issues). The original [HomeBrewTalk thread](https://homebrewtalk.com/threads/brew-bubbles-web-enabled-airlock.673559/) remains available as a historical community resource.
 
 I really hope some of you will get some use out of this.

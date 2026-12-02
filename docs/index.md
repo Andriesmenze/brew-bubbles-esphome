@@ -24,7 +24,9 @@ If you use temperature control already, such as BrewPi Remix or Fermentrack, Bre
 
 ## Community Channels
 
-Use [GitHub Discussions] for questions and community help. Report reproducible defects through [GitHub Issues]. These channels remain active, but individual support and response times are not promised.
+For the original hardware and the 2.2.3 firmware, use the upstream [GitHub Discussions] for questions and community help, and report reproducible defects through its [GitHub Issues]. These channels remain active, but individual support and response times are not promised.
+
+Report problems with the ESPHome configuration in the [fork's issues] instead.
 
 ## Table of Contents
 
@@ -47,3 +49,4 @@ troubleshooting/index
 [fermentrack]: https://www.fermentrack.com
 [github discussions]: https://github.com/lbussy/brew-bubbles/discussions
 [github issues]: https://github.com/lbussy/brew-bubbles/issues
+[fork's issues]: https://github.com/Andriesmenze/brew-bubbles-esphome/issues
