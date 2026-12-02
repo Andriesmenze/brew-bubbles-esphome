@@ -2,7 +2,7 @@
 ---
 *It beats watching the grass grow!*
 
-> **About this fork:** this is a fork of [lbussy/brew-bubbles](https://github.com/lbussy/brew-bubbles) by Lee C. Bussy. It replaces the 2.2.3 Arduino firmware with an [ESPHome](https://esphome.io) configuration for the same Brew Bubbles shield, so the counter reports straight to Home Assistant. The hardware, bracket and assembly documentation are unchanged from the original project. See [ESPHome firmware](#esphome-firmware) below.
+> **About this fork:** this is a fork of [lbussy/brew-bubbles](https://github.com/lbussy/brew-bubbles) by Lee C. Bussy. It replaces the 2.2.3 Arduino firmware with an [ESPHome](https://esphome.io) configuration for the same Brew Bubbles shield, so the counter reports straight to Home Assistant. The hardware, bracket and assembly documentation are unchanged from the original project. The introduction below is the original project's and describes the 2.2.3 firmware; see [ESPHome firmware](#esphome-firmware) for what this fork does differently.
 
 I just did a Google search:
 
@@ -27,6 +27,8 @@ Well, if you want to go crazy, you can connect Brew Bubbles to [Brewer's Friend]
 Have I piqued your interest? Want to know how to get started? I'm glad you asked. The average garage handyman can build brew Bubbles for around $10, and it takes all of an hour before you are up and running.
 
 ## ESPHome firmware
+
+The 2.2.3 web page and the Brewer's Friend, BrewPi Remix and Fermentrack integrations described above belong to the original firmware. The ESPHome firmware has its own status page and sends its readings to Home Assistant, which can forward them to other services.
 
 This fork adds an [ESPHome](https://esphome.io) configuration for the Brew Bubbles shield in [`esphome/`](esphome/). It counts bubbles the same way as the original firmware (rising edges over a 60 s loop, reported as the average of the last 15 readings), reads the optional room and vessel DS18B20 probes, and reports to Home Assistant through the built-in ESPHome integration. See [docs/esphome/index.md](docs/esphome/index.md) for setup, the entity list, and how it compares with the 2.2.3 firmware.
 
