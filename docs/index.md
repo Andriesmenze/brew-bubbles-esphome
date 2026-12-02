@@ -49,4 +49,4 @@ troubleshooting/index
 [fermentrack]: https://www.fermentrack.com
 [github discussions]: https://github.com/lbussy/brew-bubbles/discussions
 [github issues]: https://github.com/lbussy/brew-bubbles/issues
-[fork's issues]: https://github.com/Andriesmenze/brew-bubbles-esphome/issues
+[fork's issues]: https://github.com/vanderMerkProjects/brew-bubbles-esphome/issues

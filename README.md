@@ -32,7 +32,7 @@ This fork adds an [ESPHome](https://esphome.io) configuration for the Brew Bubbl
 
 The 2.2.3 PlatformIO source is no longer part of this fork's working tree. The released binaries and a source archive are kept in [`preserved/2.2.3/`](preserved/2.2.3/), and the full source remains in the git history and the [upstream repository](https://github.com/lbussy/brew-bubbles).
 
-Report problems with the ESPHome configuration in this fork's [issues](https://github.com/Andriesmenze/brew-bubbles-esphome/issues), not upstream.
+Report problems with the ESPHome configuration in this fork's [issues](https://github.com/vanderMerkProjects/brew-bubbles-esphome/issues), not upstream.
 
 ## Original project
 
